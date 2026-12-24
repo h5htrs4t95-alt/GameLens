@@ -25,17 +25,18 @@
     "no_input",
     "holdout"
   ],
-  "phase": "freeze",
-  "revision": "77d166249be2",
+  "phase": "evaluation",
+  "revision": "aa94c5b0107a",
   "schema_version": 1,
   "status": "RUNNING",
-  "updated_at": "2026-12-24T09:27:57Z",
+  "updated_at": "2026-12-24T09:46:52Z",
   "verified": [
     "audit",
     "geometry",
     "detection",
     "tracking",
     "policy",
-    "ranking"
+    "ranking",
+    "freeze"
   ]
 }

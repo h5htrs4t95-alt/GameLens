@@ -3,11 +3,11 @@
 | Field | Last recorded value |
 |---|---|
 | Version | 0.4.0 · Perception |
-| Stage | **RUNNING** · Seal models and scoring rules before independent evaluation |
-| Observed | 2026-12-24T09:27:57Z UTC |
-| Development revision | `77d166249be2` |
+| Stage | **RUNNING** · Score frozen policies on unseen games |
+| Observed | 2026-12-24T09:46:52Z UTC |
+| Development revision | `aa94c5b0107a` |
 | Training | encoder · COMPLETED · epoch 12/12 · last observed 2026-12-24T09:18:19+00:00 |
-| Next | Score frozen policies on unseen games |
+| Next | Check read-only inference, review and data controls |
 | Human assistance | No blocking request recorded. Human input studies require new consent. |
 
 This is a point-in-time snapshot. A stopped publisher leaves the previous timestamp in place. [Latest verified metrics](metrics/latest.json) are independent of work in progress.
@@ -24,8 +24,8 @@ This is a point-in-time snapshot. A stopped publisher leaves the previous timest
 - **COMPLETED**　Measure camera compensation and track continuity
 - **COMPLETED**　Train matched controls with and without human cursor signals
 - **COMPLETED**　Test directed attack timing and candidate ranking
-- **RUNNING**　Seal models and scoring rules before independent evaluation
-- **PLANNED**　Score frozen policies on unseen games
+- **COMPLETED**　Seal models and scoring rules before independent evaluation
+- **RUNNING**　Score frozen policies on unseen games
 - **PLANNED**　Check read-only inference, review and data controls
 - **PLANNED**　Review evidence and document remaining gaps
 

@@ -1,6 +1,6 @@
 # Handoff for independent review
 
-**Snapshot**　2026-12-24T09:27:57Z UTC · 77d166249be2 · Seal models and scoring rules before independent evaluation
+**Snapshot**　2026-12-24T09:46:52Z UTC · aa94c5b0107a · Score frozen policies on unseen games
 
 ## Goal and boundaries
 
