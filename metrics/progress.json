@@ -20,17 +20,20 @@
     "projection",
     "coverage",
     "controls",
-    "limited"
+    "limited",
+    "client",
+    "no_input"
   ],
   "phase": "ranking",
-  "revision": "15e19bab4bbe",
+  "revision": "e1e861269b9e",
   "schema_version": 1,
   "status": "RUNNING",
-  "updated_at": "2026-12-24T04:56:10Z",
+  "updated_at": "2026-12-24T07:53:11Z",
   "verified": [
     "audit",
     "geometry",
     "detection",
+    "tracking",
     "policy"
   ]
 }

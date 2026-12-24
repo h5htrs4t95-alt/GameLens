@@ -4,8 +4,8 @@
 |---|---|
 | Version | 0.4.0 · Perception |
 | Stage | **RUNNING** · Test directed attack timing and candidate ranking |
-| Observed | 2026-12-24T04:56:10Z UTC |
-| Development revision | `15e19bab4bbe` |
+| Observed | 2026-12-24T07:53:11Z UTC |
+| Development revision | `e1e861269b9e` |
 | Training | ranker · COMPLETED · epoch 26/26 · last observed 2026-12-24T04:50:21+00:00 |
 | Next | Seal models and scoring rules before independent evaluation |
 | Human assistance | No blocking request recorded. Human input studies require new consent. |
@@ -21,7 +21,7 @@ This is a point-in-time snapshot. A stopped publisher leaves the previous timest
 - **COMPLETED**　Reproduce the missing-cursor failure
 - **COMPLETED**　Validate screen targets against offline replay geometry
 - **COMPLETED**　Evaluate detection and role assignment on visible bars
-- **PLANNED**　Measure camera compensation and track continuity
+- **COMPLETED**　Measure camera compensation and track continuity
 - **COMPLETED**　Train matched controls with and without human cursor signals
 - **RUNNING**　Test directed attack timing and candidate ranking
 - **PLANNED**　Seal models and scoring rules before independent evaluation
@@ -35,6 +35,8 @@ This is a point-in-time snapshot. A stopped publisher leaves the previous timest
 - Report unmapped targets and missed detections alongside conditional scores.
 - The same supervision, time horizon and seed schedule must be used across inputs.
 - Small match counts limit inference across players and game patches.
+- A valid client capture alone cannot establish a stable player camera.
+- No synchronized participant keyboard or mouse demonstration is in this study.
 
 Test correspondence before using automatic labels. Audit the signals available to a cursor-free policy and score failures separately. Use matched data, separate game splits and a fixed horizon.
 
