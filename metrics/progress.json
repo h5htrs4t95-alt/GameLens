@@ -20,16 +20,17 @@
     "projection",
     "coverage",
     "controls",
-    "no_input"
+    "limited"
   ],
-  "phase": "policy",
-  "revision": "8f7e6d93ce3d",
+  "phase": "ranking",
+  "revision": "15e19bab4bbe",
   "schema_version": 1,
   "status": "RUNNING",
-  "updated_at": "2026-12-24T04:46:42Z",
+  "updated_at": "2026-12-24T04:49:58Z",
   "verified": [
     "audit",
     "geometry",
-    "detection"
+    "detection",
+    "policy"
   ]
 }

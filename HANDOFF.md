@@ -1,6 +1,6 @@
 # Handoff for independent review
 
-**Snapshot**　2026-12-24T04:46:42Z UTC · 8f7e6d93ce3d · Train matched controls with and without human cursor signals
+**Snapshot**　2026-12-24T04:49:58Z UTC · 15e19bab4bbe · Test directed attack timing and candidate ranking
 
 ## Goal and boundaries
 

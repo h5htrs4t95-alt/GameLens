@@ -3,11 +3,11 @@
 | Field | Last recorded value |
 |---|---|
 | Version | 0.4.0 · Perception |
-| Stage | **RUNNING** · Train matched controls with and without human cursor signals |
-| Observed | 2026-12-24T04:46:42Z UTC |
-| Development revision | `8f7e6d93ce3d` |
+| Stage | **RUNNING** · Test directed attack timing and candidate ranking |
+| Observed | 2026-12-24T04:49:58Z UTC |
+| Development revision | `15e19bab4bbe` |
 | Training | intent · COMPLETED · epoch 12/12 · last observed 2026-12-24T04:46:38+00:00 |
-| Next | Test directed attack timing and candidate ranking |
+| Next | Seal models and scoring rules before independent evaluation |
 | Human assistance | No blocking request recorded. Human input studies require new consent. |
 
 This is a point-in-time snapshot. A stopped publisher leaves the previous timestamp in place. [Latest verified metrics](metrics/latest.json) are independent of work in progress.
@@ -22,8 +22,8 @@ This is a point-in-time snapshot. A stopped publisher leaves the previous timest
 - **COMPLETED**　Validate screen targets against offline replay geometry
 - **COMPLETED**　Evaluate detection and role assignment on visible bars
 - **PLANNED**　Measure camera compensation and track continuity
-- **RUNNING**　Train matched controls with and without human cursor signals
-- **PLANNED**　Test directed attack timing and candidate ranking
+- **COMPLETED**　Train matched controls with and without human cursor signals
+- **RUNNING**　Test directed attack timing and candidate ranking
 - **PLANNED**　Seal models and scoring rules before independent evaluation
 - **PLANNED**　Score frozen policies on unseen games
 - **PLANNED**　Check read-only inference, review and data controls
@@ -34,7 +34,7 @@ This is a point-in-time snapshot. A stopped publisher leaves the previous timest
 - Screen-to-entity correspondence requires independent geometric and visual agreement.
 - Report unmapped targets and missed detections alongside conditional scores.
 - The same supervision, time horizon and seed schedule must be used across inputs.
-- No synchronized participant keyboard or mouse demonstration is in this study.
+- Small match counts limit inference across players and game patches.
 
 Test correspondence before using automatic labels. Audit the signals available to a cursor-free policy and score failures separately. Use matched data, separate game splits and a fixed horizon.
 
