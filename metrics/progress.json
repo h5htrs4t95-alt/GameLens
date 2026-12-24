@@ -1,10 +1,10 @@
 {
   "activity": {
-    "epoch": 26,
-    "model": "ranker",
+    "epoch": 12,
+    "model": "intent",
     "status": "COMPLETED",
-    "total": 26,
-    "updated": "2026-12-24T04:50:21+00:00"
+    "total": 12,
+    "updated": "2026-12-24T07:55:38+00:00"
   },
   "audit": {
     "attack_delta": -69,
@@ -28,7 +28,7 @@
   "revision": "e1e861269b9e",
   "schema_version": 1,
   "status": "RUNNING",
-  "updated_at": "2026-12-24T07:53:11Z",
+  "updated_at": "2026-12-24T07:56:07Z",
   "verified": [
     "audit",
     "geometry",
