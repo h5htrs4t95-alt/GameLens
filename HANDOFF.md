@@ -1,6 +1,6 @@
 # Handoff for independent review
 
-**Snapshot**　2026-12-24T03:38:25Z UTC · 59c9a08a62b3 · Validate screen targets against offline replay geometry
+**Snapshot**　2026-12-24T04:08:14Z UTC · 4e7dd06b0a1b · Evaluate detection and role assignment on visible bars
 
 ## Goal and boundaries
 

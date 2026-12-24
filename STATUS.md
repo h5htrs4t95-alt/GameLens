@@ -3,11 +3,11 @@
 | Field | Last recorded value |
 |---|---|
 | Version | 0.4.0 · Perception |
-| Stage | **RUNNING** · Validate screen targets against offline replay geometry |
-| Observed | 2026-12-24T03:38:25Z UTC |
-| Development revision | `59c9a08a62b3` |
-| Training | No active training heartbeat reported. |
-| Next | Evaluate detection and role assignment on visible bars |
+| Stage | **RUNNING** · Evaluate detection and role assignment on visible bars |
+| Observed | 2026-12-24T04:08:14Z UTC |
+| Development revision | `4e7dd06b0a1b` |
+| Training | detector · RUNNING · epoch 1/14 · last observed 2026-12-24T04:08:14+00:00 |
+| Next | Measure camera compensation and track continuity |
 | Human assistance | No blocking request recorded. Human input studies require new consent. |
 
 This is a point-in-time snapshot. A stopped publisher leaves the previous timestamp in place. [Latest verified metrics](metrics/latest.json) are independent of work in progress.
@@ -19,8 +19,8 @@ This is a point-in-time snapshot. A stopped publisher leaves the previous timest
 ## Research log
 
 - **COMPLETED**　Reproduce the missing-cursor failure
-- **RUNNING**　Validate screen targets against offline replay geometry
-- **PLANNED**　Evaluate detection and role assignment on visible bars
+- **COMPLETED**　Validate screen targets against offline replay geometry
+- **RUNNING**　Evaluate detection and role assignment on visible bars
 - **PLANNED**　Measure camera compensation and track continuity
 - **PLANNED**　Train matched controls with and without human cursor signals
 - **PLANNED**　Test directed attack timing and candidate ranking
@@ -32,6 +32,8 @@ This is a point-in-time snapshot. A stopped publisher leaves the previous timest
 ## Limits and current checks
 
 - Screen-to-entity correspondence requires independent geometric and visual agreement.
+- Report unmapped targets and missed detections alongside conditional scores.
+- Small match counts limit inference across players and game patches.
 - No synchronized participant keyboard or mouse demonstration is in this study.
 
 Test correspondence before using automatic labels. Audit the signals available to a cursor-free policy and score failures separately. Use matched data, separate game splits and a fixed horizon.

@@ -10,7 +10,7 @@ A real-time visual game agent research project exploring gameplay understanding,
 
 **See. Understand. Act.** We study how a visual agent can select a target before a player acts. Dota 2 is the first domain. The live client is observation-only.
 
-> **0.4.0 · RUNNING**　Validate screen targets against offline replay geometry　[Latest verified evidence](metrics/latest.json)
+> **0.4.0 · RUNNING**　Evaluate detection and role assignment on visible bars　[Latest verified evidence](metrics/latest.json)
 
 ## What changed after training?
 
@@ -21,7 +21,7 @@ On four held-out matches, a short history of panel and visible cursor signals im
 | [Foundation](docs/versions/v0.1.0.md) | 107.7 ms per replay turn | Latency measures scheduling |
 | [Shadow](docs/versions/v0.2.0.md) | 32.0 FPS window capture | Background stream, no confirmed combat |
 | [Learning](docs/versions/v0.3.0.md) | 91,925 supervised windows | No raw battlefield input |
-| [Perception](docs/versions/v0.4.0.md) | Validate screen targets against offline replay geometry | See [acceptance boundaries](docs/limitations/README.md) |
+| [Perception](docs/versions/v0.4.0.md) | Evaluate detection and role assignment on visible bars | See [acceptance boundaries](docs/limitations/README.md) |
 
 ![Learning curve](assets/charts/learning.svg)
 
