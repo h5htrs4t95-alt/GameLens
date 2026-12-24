@@ -4,9 +4,9 @@
 |---|---|
 | Version | 0.4.0 · Perception |
 | Stage | **RUNNING** · Evaluate detection and role assignment on visible bars |
-| Observed | 2026-12-24T04:08:27Z UTC |
+| Observed | 2026-12-24T04:08:41Z UTC |
 | Development revision | `4e7dd06b0a1b` |
-| Training | detector · COMPLETED · epoch 14/14 · last observed 2026-12-24T04:08:27+00:00 |
+| Training | detector · COMPLETED · epoch 14/14 · last observed 2026-12-24T04:08:31+00:00 |
 | Next | Measure camera compensation and track continuity |
 | Human assistance | No blocking request recorded. Human input studies require new consent. |
 
