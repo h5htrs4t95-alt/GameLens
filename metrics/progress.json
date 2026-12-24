@@ -1,10 +1,10 @@
 {
   "activity": {
-    "epoch": 14,
-    "model": "detector",
-    "status": "COMPLETED",
-    "total": 14,
-    "updated": "2026-12-24T04:08:31+00:00"
+    "epoch": 0,
+    "model": "intent",
+    "status": "RUNNING",
+    "total": 12,
+    "updated": "2026-12-24T04:41:24+00:00"
   },
   "audit": {
     "attack_delta": -69,
@@ -19,16 +19,17 @@
   "notices": [
     "projection",
     "coverage",
-    "limited",
+    "controls",
     "no_input"
   ],
-  "phase": "detection",
-  "revision": "4e7dd06b0a1b",
+  "phase": "policy",
+  "revision": "8f7e6d93ce3d",
   "schema_version": 1,
   "status": "RUNNING",
-  "updated_at": "2026-12-24T04:08:41Z",
+  "updated_at": "2026-12-24T04:41:24Z",
   "verified": [
     "audit",
-    "geometry"
+    "geometry",
+    "detection"
   ]
 }

@@ -1,6 +1,6 @@
 # Handoff for independent review
 
-**Snapshot**　2026-12-24T04:08:41Z UTC · 4e7dd06b0a1b · Evaluate detection and role assignment on visible bars
+**Snapshot**　2026-12-24T04:41:24Z UTC · 8f7e6d93ce3d · Train matched controls with and without human cursor signals
 
 ## Goal and boundaries
 
