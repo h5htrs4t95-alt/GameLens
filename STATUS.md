@@ -4,9 +4,9 @@
 |---|---|
 | Version | 0.4.0 · Perception |
 | Stage | **RUNNING** · Train matched controls with and without human cursor signals |
-| Observed | 2026-12-24T04:41:24Z UTC |
+| Observed | 2026-12-24T04:45:43Z UTC |
 | Development revision | `8f7e6d93ce3d` |
-| Training | intent · RUNNING · epoch 0/12 · last observed 2026-12-24T04:41:24+00:00 |
+| Training | intent · RUNNING · epoch 5/12 · last observed 2026-12-24T04:45:42+00:00 |
 | Next | Test directed attack timing and candidate ranking |
 | Human assistance | No blocking request recorded. Human input studies require new consent. |
 
