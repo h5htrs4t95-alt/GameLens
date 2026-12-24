@@ -1,0 +1,60 @@
+![GameLens — See. Understand. Act.](assets/previews/cover.svg)
+
+[English](README.md)　/　[简体中文](README.zh-CN.md)　·　[Research Lab](https://h5htrs4t95-alt.github.io/GameLens/)　·　[Status](STATUS.md)　·　[Handoff](HANDOFF.md)
+
+![Stage](https://img.shields.io/badge/Perception-RUNNING-007d72?style=flat-square) ![Protocol](https://img.shields.io/badge/Evaluation-match%20held%20out-335485?style=flat-square) ![Mode](https://img.shields.io/badge/Client-read%20only-53576f?style=flat-square)
+
+# GameLens
+
+**See. Understand. Act.** 从可见像素理解游戏、模仿人类行为，研究实时决策。首个研究场景是 Dota 2，客户端保持只读。
+
+> **0.4.0 · RUNNING**　核验离线回放与屏幕单位的对应　[最新有效数据](metrics/latest.json)
+
+## 从录像中学到了什么
+
+莉娜四场独立测试上，将单帧扩展为短时面板与可见箭头历史后，四类指令的 Macro F1 从 0.352 提高到 0.397。增加高频光标后总分提高，攻击召回下降。我们正在检验战场目标能提供多少独立信息。
+
+| 版本 | 实验证据 | 边界 |
+|---|---|---|
+| [0.1 基础](docs/versions/v0.1.0.md) | 录像单步 107.7 毫秒 | 延迟不能代表决策正确率 |
+| [0.2 影子](docs/versions/v0.2.0.md) | 后台窗口采集 32.0 FPS | 未取得实战成功证据 |
+| [0.3 学习](docs/versions/v0.3.0.md) | 91,925 个监督窗口 | 没有输入战场单位 |
+| [0.4 感知](docs/versions/v0.4.0.md) | 核验离线回放与屏幕单位的对应 | 见[能力边界](docs/limitations/README.md) |
+
+![学习曲线](assets/charts/learning.svg)
+
+## 系统架构
+
+```mermaid
+flowchart LR
+  O[可见画面] --> V[视觉观察]
+  V --> M[因果历史]
+  M --> P[意图模型]
+  V --> T[目标跟踪]
+  P --> R[候选排序]
+  T --> R
+  R --> S[只读提案]
+  L[录像指令] -. 离线标注 .-> E[训练与评估]
+  S -. 独立评分 .-> E
+```
+
+图中包含研究目标。具体进展以[最新状态](STATUS.md)为准。策略不读取回放实体编号、隐藏位置或未来画面。读到的命令仅用于离线标注和评分。
+
+## 查看证据
+
+[模型对照](docs/experiments/README.md) · [性能](docs/benchmarks/README.md) · [数据说明](docs/datasets/README.md) · [失败与限制](docs/limitations/README.md)
+
+![模型对照](assets/charts/baselines.svg)
+
+<details><summary>训练损失与验证集曲线</summary>
+
+![损失](assets/charts/loss.svg)
+![验证](assets/charts/validation.svg)
+
+</details>
+
+## 研究方向
+
+分别验证看见目标、决定攻击、选对具体单位和延迟后仍能保持身份。保留错误、拒绝和缺失样本。[路线图](ROADMAP.md) · [版本历史](CHANGELOG.md) · [参考资料](RESEARCH.md)
+
+本仓库只发布经审核的聚合研究结果与原创图表。完整研发源码、私人历史、模型权重、录像、原始训练日志和操作组件保留在本地。可通过 [Issue](https://github.com/h5htrs4t95-alt/GameLens/issues/new/choose) 提交建议。任何建议都不会自动转化为可执行命令。

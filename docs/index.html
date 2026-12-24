@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A real-time visual game agent research project exploring gameplay understanding, imitation learning and autonomous decision-making."><title>GameLens AI Research Lab</title>
+<style>
+*{box-sizing:border-box}body{font:17px/1.65 system-ui,Arial,sans-serif;color:#e7eff9;background:#0b1622;margin:0}
+main{max-width:1180px;margin:auto;padding:22px 5vw 48px}nav,footer,.row{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+nav{font-size:14px}nav b{font-size:21px;margin-right:auto}a{color:#83edcf;text-decoration:none}a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.12;letter-spacing:-.04em}h1{font-size:clamp(52px,7.6vw,96px);margin:24px 0}h2{font-size:clamp(30px,4vw,50px);max-width:820px;margin:14px 0 24px}h3{font-size:23px}
+.hero{display:grid;grid-template-columns:1.45fr 1fr;gap:22px;align-items:center;padding:66px 0 38px}
+p{color:#b4c4d5;max-width:760px}small{color:#83edcf;font:14px monospace;letter-spacing:.06em}.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+article{background:#102335;border:1px solid #294450;border-radius:20px;padding:22px}article strong{font-size:36px;color:#83edcf;display:block}
+section{padding:50px 0;border-top:1px solid #294450;margin-top:36px}svg,img{display:block;width:100%;height:auto}.plots{display:grid;grid-template-columns:1fr;gap:20px}.path{color:#83edcf;font:17px/2 monospace}
+footer{color:#92a8bf;font-size:14px}@media(max-width:760px){.hero,.tiles{grid-template-columns:1fr}.hero svg{display:none}nav{gap:12px}.hero{padding-top:40px}section{padding:28px 0}}
+</style></head><body><main><nav><b>◎ GameLens</b><a href="#results">Evidence</a><a href="#design">Architecture</a><a href="#history">Milestones</a><a href="https://github.com/h5htrs4t95-alt/GameLens/blob/main/README.zh-CN.md">中文</a></nav>
+<div class="hero"><div><small>GAME AI RESEARCH LAB　 /　 VISION</small><h1>See.<br>Understand.<br><span style="color:#83edcf">Act.</span></h1>
+<p>A real-time visual game agent research project exploring gameplay understanding, imitation learning and autonomous decision-making.</p><a href="https://github.com/h5htrs4t95-alt/GameLens">Explore the research repository ↗</a></div>
+<svg viewBox="0 0 400 440" aria-label="Abstract sensing motif"><defs><pattern id="mesh" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.5" fill="#335065"/></pattern></defs><rect width="400" height="440" fill="url(#mesh)"/>
+<g fill="none" stroke-width="2"><circle cx="204" cy="211" r="143" stroke="#315c69"/><circle cx="204" cy="211" r="97" stroke="#509887"/>
+<path d="M21 331Q119 373 204 211T377 43" stroke="#8df2ca" stroke-width="4" stroke-dasharray="7 7"/>
+<path d="M154 188v-27h27m46 0h27v27m0 46v27h-27m-46 0h-27v-27" stroke="#8df2ca" stroke-width="6"/>
+<circle cx="204" cy="211" r="15" fill="#8df2ca"/><circle cx="97" cy="178" r="10" fill="#edb376"/><circle cx="310" cy="283" r="10" fill="#a196f4"/></g></svg></div>
+<article><small>0.4 PERCEPTION　 /　 RUNNING　 ·　 2026-12-24T03:38:25Z</small><h3>Validate screen targets against offline replay geometry</h3><p>核验离线回放与屏幕单位的对应</p><a href="https://github.com/h5htrs4t95-alt/GameLens/blob/main/STATUS.md">Last verified update ↗</a></article>
+<section id="results"><small>01　 /　 LEARNING FROM GAMEPLAY</small><h2>What can two seconds of visual history tell us?</h2>
+<div class="tiles"><article><strong>91,925</strong>Training windows</article><article><strong>44,959</strong>Held-out windows</article><article><strong>0.397</strong>Temporal macro F1</article></div>
+<p>Version 0.3 used the panel and cursor visible in the video. Extra cursor samples improved the composite score but reduced attack recall. We report true action timing and incorrect calls separately.</p>
+<div class="plots"><img src="figures/comparison.svg" alt="Macro F1 on the same four games"><img src="figures/scale.svg" alt="Learning curve across seven budgets"></div></section>
+<section id="design"><small>02　 /　 SYSTEM DESIGN</small><h2>Separate perception, selection and feedback.</h2>
+<div class="path">Pixels → visible objects → history → intent → target proposal</div><p>Offline replay labels are isolated from deployment inputs. Future frames are reserved for offline labelling. The live observer sends no actions to the game.</p></section>
+<section id="history"><small>03　 /　 RESEARCH TIMELINE</small><h2>Four versions, four different questions.</h2>
+<p><b>0.1　Foundation</b>　Can the local agent meet a time budget? A replay turn averaged 107.7 ms in one configuration.</p>
+<p><b>0.2　Shadow</b>　Can we capture a client? A 32.0 FPS background run yielded no active proposals.</p>
+<p><b>0.3　Learning</b>　Will a learned model transfer to another hero? Small-sample adaptation helped on an independent replication.</p>
+<p><b>0.4　Perception</b>　Can the model choose a specific unit even when it cannot see the player's cursor?</p>
+<a href="https://github.com/h5htrs4t95-alt/GameLens/blob/main/ROADMAP.md">Read the roadmap ↗</a></section>
+<footer>GameLens · Non-commercial research <a href="https://github.com/h5htrs4t95-alt/GameLens/blob/main/RESEARCH.md">Data attribution and sources</a></footer></main></body></html>

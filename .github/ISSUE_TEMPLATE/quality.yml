@@ -1,0 +1,17 @@
+name: Data quality or benchmark issue
+description: Report a reproducibility or interpretation problem
+title: "[Evidence] "
+labels: ["data-quality", "review"]
+body:
+  - type: input
+    id: experiment
+    attributes:
+      label: Public experiment ID and revision
+    validations:
+      required: true
+  - type: textarea
+    id: finding
+    attributes:
+      label: Observed discrepancy and safe verification steps
+    validations:
+      required: true

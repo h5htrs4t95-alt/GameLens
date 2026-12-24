@@ -1,0 +1,22 @@
+{
+  "accuracy": null,
+  "experiment_id": "perception",
+  "experiment_status": "UNVERIFIED",
+  "macro_f1": null,
+  "prior_cohort_audit": {
+    "attack_delta": -69,
+    "cast_delta": -9,
+    "correct_missing_attack": 0,
+    "correct_missing_cast": 0,
+    "missing_attack": 96,
+    "missing_cast": 11,
+    "restarts": 7512,
+    "true_move_delta": 83
+  },
+  "schema_version": 1,
+  "source_revision": "59c9a08a62b3",
+  "target_accuracy": null,
+  "tracking_accuracy": null,
+  "updated_at": "2026-12-24T03:38:25Z",
+  "version": "0.4.0"
+}

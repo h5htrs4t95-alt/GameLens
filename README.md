@@ -1,2 +1,62 @@
+![GameLens — See. Understand. Act.](assets/previews/cover.svg)
+
+[English](README.md)　/　[简体中文](README.zh-CN.md)　·　[Research Lab](https://h5htrs4t95-alt.github.io/GameLens/)　·　[Status](STATUS.md)　·　[Handoff](HANDOFF.md)
+
+![Stage](https://img.shields.io/badge/Perception-RUNNING-007d72?style=flat-square) ![Protocol](https://img.shields.io/badge/Evaluation-match%20held%20out-335485?style=flat-square) ![Mode](https://img.shields.io/badge/Client-read%20only-53576f?style=flat-square)
+
 # GameLens
-A real-time visual game agent that learns from human gameplay, understands dynamic environments, and makes autonomous decisions.
+
+A real-time visual game agent research project exploring gameplay understanding, imitation learning and autonomous decision-making.
+
+**See. Understand. Act.** We study how a visual agent can select a target before a player acts. Dota 2 is the first domain. The live client is observation-only.
+
+> **0.4.0 · RUNNING**　Validate screen targets against offline replay geometry　[Latest verified evidence](metrics/latest.json)
+
+## What changed after training?
+
+On four held-out matches, a short history of panel and visible cursor signals improved four-way macro F1 from 0.352 for a single frame to 0.397. A 30 Hz cursor correction improved the aggregate, while attack recall fell. The value of visible battlefield objects is the next question.
+
+| Study | Evidence | Constraint |
+|---|---|---|
+| [Foundation](docs/versions/v0.1.0.md) | 107.7 ms per replay turn | Latency measures scheduling |
+| [Shadow](docs/versions/v0.2.0.md) | 32.0 FPS window capture | Background stream, no confirmed combat |
+| [Learning](docs/versions/v0.3.0.md) | 91,925 supervised windows | No raw battlefield input |
+| [Perception](docs/versions/v0.4.0.md) | Validate screen targets against offline replay geometry | See [acceptance boundaries](docs/limitations/README.md) |
+
+![Learning curve](assets/charts/learning.svg)
+
+## Research architecture
+
+```mermaid
+flowchart LR
+  O[Visible frames] --> V[Visual observations]
+  V --> M[Causal history]
+  M --> P[Intent policy]
+  V --> T[Object tracking]
+  P --> R[Candidate ranking]
+  T --> R
+  R --> S[Read-only proposals]
+  L[Replay commands] -. offline labels .-> E[Training and evaluation]
+  S -. independent scoring .-> E
+```
+
+The diagram includes research targets. [Verified scope](STATUS.md) is tracked independently. The policy never reads replay entity IDs or future observations. The engine creates proposals for evaluation.
+
+## Inspect the evidence
+
+[Model comparisons](docs/experiments/README.md) · [Timings](docs/benchmarks/README.md) · [Dataset protocol](docs/datasets/README.md) · [Limitations](docs/limitations/README.md)
+
+![Model comparison](assets/charts/baselines.svg)
+
+<details><summary>Training loss and validation F1</summary>
+
+![Loss](assets/charts/loss.svg)
+![Validation](assets/charts/validation.svg)
+
+</details>
+
+## What comes next?
+
+Separate seeing a target from choosing it. Evaluate attack onset, concrete identity, camera changes and cancellation under delay. [Roadmap](ROADMAP.md) · [Milestones](CHANGELOG.md) · [Research sources](RESEARCH.md)
+
+This repository contains selected aggregate results and original diagrams. The private development history, model files, recordings, raw training logs and execution components remain outside it. Suggestions are welcome through [research issues](https://github.com/h5htrs4t95-alt/GameLens/issues/new/choose). No issue is executed automatically.

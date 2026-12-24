@@ -1,0 +1,55 @@
+{
+  "accuracy": null,
+  "architecture": "Resident + asynchronous WGC",
+  "attack_recall": null,
+  "baseline": null,
+  "cast_recall": null,
+  "controlled_clock_hz": 30,
+  "controlled_hits": {
+    "0": {
+      "confirm": 127,
+      "fixed": 114
+    },
+    "36": {
+      "confirm": 108,
+      "fixed": 109
+    },
+    "6": {
+      "confirm": 113,
+      "fixed": 114
+    }
+  },
+  "controlled_trials": 128,
+  "dataset_summary": null,
+  "effective_decision_hz": 5.0,
+  "effective_fps": 32.001,
+  "end_to_end_latency_ms": {
+    "avg": 155.353,
+    "p50": 151.859,
+    "p95": 178.547
+  },
+  "evaluation_environment": "background client capture, no control",
+  "experiment_id": "shadow-background",
+  "experiment_status": "COMPLETED",
+  "frames": 57601,
+  "gpu_memory_mib": null,
+  "inference_latency_ms": null,
+  "limitations": "No confirmed battle decisions. The controlled test is a different task.",
+  "macro_f1": null,
+  "model_name": "Lumine 2",
+  "nonempty": 0,
+  "parsed": 9001,
+  "precision": null,
+  "random_seeds": null,
+  "recall": null,
+  "schema_version": 1,
+  "source_revision": "a2b6422",
+  "target_accuracy": null,
+  "test_samples": 9001,
+  "tracking_accuracy": null,
+  "training_duration_s": null,
+  "training_samples": null,
+  "updated_at": "2026-12-23T05:35:28Z",
+  "validation_samples": null,
+  "version": "0.2.0"
+}

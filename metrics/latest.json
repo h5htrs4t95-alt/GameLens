@@ -1,0 +1,280 @@
+{
+  "accuracy": 0.530906,
+  "active_accuracy": 0.55847,
+  "architecture": "64-unit GRU + auxiliary heads",
+  "attack_recall": 0.378508,
+  "baseline": "rules",
+  "cast_recall": 0.216044,
+  "class_order": [
+    "quiet",
+    "move",
+    "attack",
+    "cast"
+  ],
+  "curve": [
+    {
+      "macro_f1": 0.172892,
+      "minutes": 0
+    },
+    {
+      "macro_f1": 0.257796,
+      "minutes": 5
+    },
+    {
+      "macro_f1": 0.29053,
+      "minutes": 15
+    },
+    {
+      "macro_f1": 0.338056,
+      "minutes": 30
+    },
+    {
+      "macro_f1": 0.365614,
+      "minutes": 60
+    },
+    {
+      "macro_f1": 0.398485,
+      "minutes": 300
+    },
+    {
+      "macro_f1": 0.397301,
+      "minutes": 325
+    }
+  ],
+  "dataset_summary": {
+    "main_views": 19,
+    "replication_views": 4,
+    "test_matches": 4,
+    "training_matches": 7
+  },
+  "effective_decision_hz": null,
+  "effective_fps": null,
+  "end_to_end_latency_ms": null,
+  "evaluation_environment": "match-held-out 200 ms, three seeds",
+  "experiment_id": "learning-lina",
+  "experiment_status": "COMPLETED",
+  "gpu_memory_mib": null,
+  "inference_latency_ms": null,
+  "joint_spell": {
+    "action_correct": 260,
+    "both_correct": 185,
+    "eligible": 1151
+  },
+  "limitations": "Cursor history and the bottom panel only. Command labels cannot identify physical key presses.",
+  "macro_f1": 0.397301,
+  "macro_f1_interval": [
+    0.378538,
+    0.413068
+  ],
+  "matched_arms": {
+    "lumine": {
+      "accuracy": 0.501032,
+      "active_accuracy": 0.0,
+      "macro_f1": 0.166896,
+      "predicted_active": 0.0,
+      "quiet_recall": 1.0
+    },
+    "rules": {
+      "accuracy": 0.407433,
+      "active_accuracy": 0.38069,
+      "macro_f1": 0.273396,
+      "predicted_active": 0.640055,
+      "quiet_recall": 0.434066
+    },
+    "t": {
+      "accuracy": 0.537509,
+      "active_accuracy": 0.554943,
+      "macro_f1": 0.413433,
+      "predicted_active": 0.626749,
+      "quiet_recall": 0.520147
+    }
+  },
+  "matched_samples": 1453,
+  "model_name": "Temporal policy",
+  "per_arm": {
+    "cnn": {
+      "accuracy": 0.525953,
+      "active_accuracy": 0.54949,
+      "macro_f1": 0.402142,
+      "predicted_active": 0.621811,
+      "quiet_recall": 0.504959
+    },
+    "current": {
+      "accuracy": 0.506024,
+      "active_accuracy": 0.529235,
+      "macro_f1": 0.352028,
+      "predicted_active": 0.603543,
+      "quiet_recall": 0.48532
+    },
+    "cursor": {
+      "accuracy": 0.536111,
+      "active_accuracy": 0.458703,
+      "macro_f1": 0.354154,
+      "predicted_active": 0.50899,
+      "quiet_recall": 0.605157
+    },
+    "hybrid": {
+      "accuracy": 0.523559,
+      "active_accuracy": 0.575234,
+      "macro_f1": 0.395576,
+      "predicted_active": 0.646167,
+      "quiet_recall": 0.477465
+    },
+    "kd": {
+      "accuracy": 0.502124,
+      "active_accuracy": 0.529817,
+      "macro_f1": 0.369114,
+      "predicted_active": 0.626941,
+      "quiet_recall": 0.477423
+    },
+    "majority": {
+      "accuracy": 0.528548,
+      "active_accuracy": 0.0,
+      "macro_f1": 0.172892,
+      "predicted_active": 0.0,
+      "quiet_recall": 1.0
+    },
+    "panel": {
+      "accuracy": 0.462607,
+      "active_accuracy": 0.437331,
+      "macro_f1": 0.329449,
+      "predicted_active": 0.566702,
+      "quiet_recall": 0.485152
+    },
+    "previous_truth": {
+      "accuracy": 0.600792,
+      "active_accuracy": 0.512314,
+      "macro_f1": 0.434659,
+      "predicted_active": 0.458662,
+      "quiet_recall": 0.679712
+    },
+    "pseud": {
+      "accuracy": 0.541212,
+      "active_accuracy": 0.542083,
+      "macro_f1": 0.402871,
+      "predicted_active": 0.586994,
+      "quiet_recall": 0.540434
+    },
+    "rapid": {
+      "accuracy": 0.562765,
+      "active_accuracy": 0.540935,
+      "macro_f1": 0.412679,
+      "predicted_active": 0.55174,
+      "quiet_recall": 0.582235
+    },
+    "rules": {
+      "accuracy": 0.427768,
+      "active_accuracy": 0.399981,
+      "macro_f1": 0.286668,
+      "predicted_active": 0.641206,
+      "quiet_recall": 0.452552
+    },
+    "sparse": {
+      "accuracy": 0.544081,
+      "active_accuracy": 0.538561,
+      "macro_f1": 0.402064,
+      "predicted_active": 0.576555,
+      "quiet_recall": 0.549005
+    },
+    "t": {
+      "accuracy": 0.530906,
+      "active_accuracy": 0.55847,
+      "macro_f1": 0.397301,
+      "predicted_active": 0.617222,
+      "quiet_recall": 0.506319
+    },
+    "uniform": {
+      "accuracy": 0.249894,
+      "active_accuracy": 0.250047,
+      "macro_f1": 0.199142,
+      "predicted_active": 0.750699,
+      "quiet_recall": 0.249758
+    }
+  },
+  "precision": [
+    0.699364,
+    0.509895,
+    0.217581,
+    0.139937
+  ],
+  "predicted_active": 0.617222,
+  "quiet_recall": 0.506319,
+  "random_seeds": [
+    301,
+    302,
+    303
+  ],
+  "recall": [
+    0.506319,
+    0.615984,
+    0.378508,
+    0.216044
+  ],
+  "schema_version": 1,
+  "source_revision": "a2d68ca",
+  "target_accuracy": null,
+  "test_samples": 44959,
+  "timing_scope": "Seed 301 epoch sum, excluding input preparation",
+  "tracking_accuracy": null,
+  "training_curve": [
+    {
+      "epoch": 1,
+      "loss": 1.466555,
+      "macro_f1": 0.380502
+    },
+    {
+      "epoch": 2,
+      "loss": 1.320674,
+      "macro_f1": 0.4172
+    },
+    {
+      "epoch": 3,
+      "loss": 1.256457,
+      "macro_f1": 0.416803
+    },
+    {
+      "epoch": 4,
+      "loss": 1.21746,
+      "macro_f1": 0.422144
+    },
+    {
+      "epoch": 5,
+      "loss": 1.185697,
+      "macro_f1": 0.415278
+    },
+    {
+      "epoch": 6,
+      "loss": 1.163219,
+      "macro_f1": 0.425217
+    },
+    {
+      "epoch": 7,
+      "loss": 1.144282,
+      "macro_f1": 0.427899
+    },
+    {
+      "epoch": 8,
+      "loss": 1.119573,
+      "macro_f1": 0.426944
+    },
+    {
+      "epoch": 9,
+      "loss": 1.106702,
+      "macro_f1": 0.428885
+    },
+    {
+      "epoch": 10,
+      "loss": 1.094713,
+      "macro_f1": 0.434681
+    }
+  ],
+  "training_duration_s": 9.267,
+  "training_samples": 91925,
+  "transfer_replication": {
+    "new": 0.294148,
+    "tune": 0.36526
+  },
+  "updated_at": "2026-12-23T20:48:57Z",
+  "validation_samples": 23482,
+  "version": "0.3.0"
+}

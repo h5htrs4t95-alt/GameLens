@@ -1,0 +1,23 @@
+name: Research proposal
+description: Propose a falsifiable experiment or review a result
+title: "[Research] "
+labels: ["research", "review"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Research question
+      description: Link a public metric or finding. Do not attach private game data.
+    validations:
+      required: true
+  - type: textarea
+    id: test
+    attributes:
+      label: Controlled comparison
+      description: Specify the input contract, baseline, falsifier and leakage checks.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Expected evidence and risk
