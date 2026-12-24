@@ -1,10 +1,10 @@
 {
   "activity": {
-    "epoch": 12,
-    "model": "intent",
-    "status": "COMPLETED",
-    "total": 12,
-    "updated": "2026-12-24T07:55:38+00:00"
+    "epoch": 1,
+    "model": "ranker",
+    "status": "RUNNING",
+    "total": 14,
+    "updated": "2026-12-24T08:08:28+00:00"
   },
   "audit": {
     "attack_delta": -69,
@@ -25,10 +25,10 @@
     "no_input"
   ],
   "phase": "ranking",
-  "revision": "e1e861269b9e",
+  "revision": "64cac55ce109",
   "schema_version": 1,
   "status": "RUNNING",
-  "updated_at": "2026-12-24T07:56:07Z",
+  "updated_at": "2026-12-24T08:08:28Z",
   "verified": [
     "audit",
     "geometry",
