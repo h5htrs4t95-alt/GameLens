@@ -4,7 +4,7 @@
     "model": "intent",
     "status": "COMPLETED",
     "total": 12,
-    "updated": "2026-12-24T08:59:52+00:00"
+    "updated": "2026-12-24T09:06:31+00:00"
   },
   "audit": {
     "attack_delta": -69,
@@ -25,10 +25,10 @@
     "no_input"
   ],
   "phase": "ranking",
-  "revision": "629580e8c237",
+  "revision": "d8e9eba3328f",
   "schema_version": 1,
   "status": "RUNNING",
-  "updated_at": "2026-12-24T08:59:55Z",
+  "updated_at": "2026-12-24T09:06:31Z",
   "verified": [
     "audit",
     "geometry",
