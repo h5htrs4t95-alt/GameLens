@@ -4,8 +4,8 @@
 |---|---|
 | Version | 0.4.0 · Perception |
 | Stage | **RUNNING** · Score frozen policies on unseen games |
-| Observed | 2026-12-24T09:46:52Z UTC |
-| Development revision | `aa94c5b0107a` |
+| Observed | 2026-12-24T10:00:00Z UTC |
+| Development revision | `7a3fbf737c79` |
 | Training | encoder · COMPLETED · epoch 12/12 · last observed 2026-12-24T09:18:19+00:00 |
 | Next | Check read-only inference, review and data controls |
 | Human assistance | No blocking request recorded. Human input studies require new consent. |

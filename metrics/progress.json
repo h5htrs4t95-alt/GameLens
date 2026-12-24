@@ -26,10 +26,10 @@
     "holdout"
   ],
   "phase": "evaluation",
-  "revision": "aa94c5b0107a",
+  "revision": "7a3fbf737c79",
   "schema_version": 1,
   "status": "RUNNING",
-  "updated_at": "2026-12-24T09:46:52Z",
+  "updated_at": "2026-12-24T10:00:00Z",
   "verified": [
     "audit",
     "geometry",

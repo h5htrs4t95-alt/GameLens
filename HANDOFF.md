@@ -1,6 +1,6 @@
 # Handoff for independent review
 
-**Snapshot**　2026-12-24T09:46:52Z UTC · aa94c5b0107a · Score frozen policies on unseen games
+**Snapshot**　2026-12-24T10:00:00Z UTC · 7a3fbf737c79 · Score frozen policies on unseen games
 
 ## Goal and boundaries
 
