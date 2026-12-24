@@ -10,18 +10,29 @@ A real-time visual game agent research project exploring gameplay understanding,
 
 **See. Understand. Act.** We study how a visual agent can select a target before a player acts. Dota 2 is the first domain. The live client is observation-only.
 
-> **0.4.0 · RUNNING**　Score frozen policies on unseen games　[Latest verified evidence](metrics/latest.json)
+> **0.4.0 · RUNNING**　Check read-only inference, review and data controls　[Latest verified evidence](metrics/latest.json)
 
-## What changed after training?
+## Can a model choose a unit without cursor coordinates?
 
-On four held-out matches, a short history of panel and visible cursor signals improved four-way macro F1 from 0.352 for a single frame to 0.397. A 30 Hz cursor correction improved the aggregate, while attack recall fell. The value of visible battlefield objects is the next question.
+Over **51,394** windows from six new games, adding battlefield objects to the HUD improved macro F1 from **0.3235** to **0.3901**. The model never reads pointer coordinates. Hover effects and rendered glyphs can still affect the pixels.
+
+It ranked the correct target first **58.6%** of the time when that unit was present among multiple candidates. Across all **1,257** first attacks, correct timing and target coincided only **8.0%** of the time. The lowest-health rule beat the network on similar creeps.
+
+![Where first attacks are lost](assets/charts/selection.svg)
+
+[Study and counterexamples](docs/versions/v0.4.0.md) · [Aggregate data](metrics/v0.4.0.json) · [Research status](STATUS.md)
+
+
+## Earlier results · 0.3
+
+On four earlier held-out matches, a short history of panel and visible cursor signals improved four-way macro F1 from 0.352 for a single frame to 0.397. A 30 Hz cursor correction improved the aggregate, while attack recall fell.
 
 | Study | Evidence | Constraint |
 |---|---|---|
 | [Foundation](docs/versions/v0.1.0.md) | 107.7 ms per replay turn | Latency measures scheduling |
 | [Shadow](docs/versions/v0.2.0.md) | 32.0 FPS window capture | Background stream, no confirmed combat |
 | [Learning](docs/versions/v0.3.0.md) | 91,925 supervised windows | No raw battlefield input |
-| [Perception](docs/versions/v0.4.0.md) | Score frozen policies on unseen games | See [acceptance boundaries](docs/limitations/README.md) |
+| [Perception](docs/versions/v0.4.0.md) | Check read-only inference, review and data controls | See [acceptance boundaries](docs/limitations/README.md) |
 
 ![Learning curve](assets/charts/learning.svg)
 
@@ -49,6 +60,8 @@ The diagram includes research targets. [Verified scope](STATUS.md) is tracked in
 ![Model comparison](assets/charts/baselines.svg)
 
 <details><summary>Training loss and validation F1</summary>
+
+![Current training](assets/charts/training04.svg)
 
 ![Loss](assets/charts/loss.svg)
 ![Validation](assets/charts/validation.svg)

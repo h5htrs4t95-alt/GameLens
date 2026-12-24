@@ -19,17 +19,17 @@
   "notices": [
     "projection",
     "coverage",
-    "controls",
     "limited",
     "client",
     "no_input",
-    "holdout"
+    "no_target",
+    "review"
   ],
-  "phase": "evaluation",
-  "revision": "7a3fbf737c79",
+  "phase": "studio",
+  "revision": "7640122303cd",
   "schema_version": 1,
   "status": "RUNNING",
-  "updated_at": "2026-12-24T10:00:00Z",
+  "updated_at": "2026-12-24T10:29:07Z",
   "verified": [
     "audit",
     "geometry",
@@ -37,6 +37,7 @@
     "tracking",
     "policy",
     "ranking",
-    "freeze"
+    "freeze",
+    "evaluation"
   ]
 }

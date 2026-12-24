@@ -12,3 +12,7 @@
 10. Review evidence and document remaining gaps / 审查交付证据与未解问题
 
 Further work requires matched consented demonstrations, independent players, new versions and validated visual targets. Live game inputs are out of scope.
+
+## Next protocol · 0.5
+
+Validate self identity and target scarcity with independent annotators. Test first-attack timing and the similar-creep weakness on a new blinded cohort. Separate raw human demonstrations by consent and match. Keep deployment observation-only.

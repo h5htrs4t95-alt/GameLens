@@ -1,5 +1,17 @@
 # Latest snapshot
 
-2026-12-24T10:00:00Z UTC · RUNNING · Score frozen policies on unseen games
+2026-12-24T10:29:07Z UTC · RUNNING · Check read-only inference, review and data controls
 
 [Status](../STATUS.md) · [Handoff](../HANDOFF.md)
+
+## Verified 0.4 evaluation
+
+The policy saw the HUD and measured units. On 51,394 windows, C reached **0.3901 macro F1** against 0.3235 for HUD only, a paired change of +0.0666 (95% match interval +0.0540 to +0.0852). The comparison with HUD plus cursor was inconclusive. Predictions remain observational.
+
+- **COMPLETED** · 87 verified fits. Three invalid controls had empty battlefield tensors and were excluded before scoring. New-game results and validation metrics are separate.
+- **COMPLETED** · Verified reference and multiple candidates for 561 first attacks, conditional top-1 58.59%. Joint correct timing and target 8.01% of 1,257.
+- **FAILED** · On 310 same-type creep choices, the neural score 46.88% trailed the lowest-health rule 53.87%.
+- **UNVERIFIED** · Physical control, true collision areas, causal gameplay impact and broad transfer. The 36-frame blind image review was performed by an AI, with no independent human adjudication.
+- **PLANNED** · Collect consented examples of target switches, compare against the low-health rule and measure joint first attacks on fresh matches.
+
+[Metrics](../metrics/v0.4.0.json) · [Experiment](../docs/versions/v0.4.0.md) · [Timing](../docs/benchmarks/README.md)

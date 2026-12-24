@@ -10,3 +10,7 @@
 | Replays show actions made by the recorded human | No counterfactual, game success rate or causal credit for the model |
 
 Unmeasured quantities are null. Match-level evidence is small. Keep benchmark conditions separate.
+
+## 0.4
+
+The strongest failure is joint attack timing and identification. Rendered bars are proxies for click regions. Overlapping effects and player hover cues remain in some frames. Compare controls on the same matches only. [Counterexamples](../versions/v0.4.0.md)

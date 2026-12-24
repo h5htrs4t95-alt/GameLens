@@ -19,8 +19,12 @@ footer{color:#92a8bf;font-size:14px}@media(max-width:760px){.hero,.tiles{grid-te
 <path d="M21 331Q119 373 204 211T377 43" stroke="#8df2ca" stroke-width="4" stroke-dasharray="7 7"/>
 <path d="M154 188v-27h27m46 0h27v27m0 46v27h-27m-46 0h-27v-27" stroke="#8df2ca" stroke-width="6"/>
 <circle cx="204" cy="211" r="15" fill="#8df2ca"/><circle cx="97" cy="178" r="10" fill="#edb376"/><circle cx="310" cy="283" r="10" fill="#a196f4"/></g></svg></div>
-<article><small>0.4 PERCEPTION　 /　 RUNNING　 ·　 2026-12-24T10:00:00Z</small><h3>Score frozen policies on unseen games</h3><p>对新比赛执行封存评估</p><a href="https://github.com/h5htrs4t95-alt/GameLens/blob/main/STATUS.md">Last verified update ↗</a></article>
-<section id="results"><small>01　 /　 LEARNING FROM GAMEPLAY</small><h2>What can two seconds of visual history tell us?</h2>
+<article><small>0.4 PERCEPTION　 /　 RUNNING　 ·　 2026-12-24T10:29:07Z</small><h3>Check read-only inference, review and data controls</h3><p>核验只读推理、复盘和数据控制</p><a href="https://github.com/h5htrs4t95-alt/GameLens/blob/main/STATUS.md">Last verified update ↗</a></article>
+<section id="perception"><small>FEATURED STUDY　 /　 0.4</small><h2>Seeing the field helps. Controlling the timing is harder.</h2>
+<div class="tiles"><article><strong>51,394</strong>Scored windows · 6 games</article><article><strong>58.6%</strong>Top choice · 561 eligible cases</article><article><strong>8.0%</strong>Right time and unit · all 1,257</article></div>
+<p>Adding visual objects raised macro F1 by 0.0666 over a HUD-only model. Deciding when to attack and keeping a credible set of targets remain the largest gaps. A simple health rule still wins on similar creeps.</p>
+<div class="plots"><img src="figures/selection.svg" alt="Selection coverage and all-order joint result"><img src="figures/perception.svg" alt="Paired models across the same new games"></div></section>
+<section id="results"><small>01　 /　 LEARNING FROM GAMEPLAY · 0.3</small><h2>What can two seconds of visual history tell us?</h2>
 <div class="tiles"><article><strong>91,925</strong>Training windows</article><article><strong>44,959</strong>Held-out windows</article><article><strong>0.397</strong>Temporal macro F1</article></div>
 <p>Version 0.3 used the panel and cursor visible in the video. Extra cursor samples improved the composite score but reduced attack recall. We report true action timing and incorrect calls separately.</p>
 <div class="plots"><img src="figures/comparison.svg" alt="Macro F1 on the same four games"><img src="figures/scale.svg" alt="Learning curve across seven budgets"></div></section>

@@ -1,6 +1,6 @@
 # Handoff for independent review
 
-**Snapshot**　2026-12-24T10:00:00Z UTC · 7a3fbf737c79 · Score frozen policies on unseen games
+**Snapshot**　2026-12-24T10:29:07Z UTC · 7640122303cd · Check read-only inference, review and data controls
 
 ## Goal and boundaries
 
@@ -12,6 +12,20 @@ Build a generalist visual game agent, beginning with real-time Dota 2 perception
 2. [Architecture](docs/architecture/README.md) separates window capture, view checks, perception and tracking, history, tactical classification, ranking and offline evaluation. The 0.3 model takes 10 panel observations and cursor history at 5 Hz. A separate 30 Hz branch estimates the visible endpoint.
 3. [Sources](docs/datasets/README.md) and [experimental protocol](docs/experiments/README.md) describe replay-to-frame pairing, labels, ablations and split discipline. [Performance](docs/benchmarks/README.md) separates wall time, warmed inference and capture clocks.
 4. Read the version reports [Foundation](docs/versions/v0.1.0.md), [Shadow](docs/versions/v0.2.0.md), [Learning](docs/versions/v0.3.0.md) and [Perception](docs/versions/v0.4.0.md). Always check [known limitations](docs/limitations/README.md) and [sources](RESEARCH.md).
+
+## Verified 0.4 evaluation
+
+The policy saw the HUD and measured units. On 51,394 windows, C reached **0.3901 macro F1** against 0.3235 for HUD only, a paired change of +0.0666 (95% match interval +0.0540 to +0.0852). The comparison with HUD plus cursor was inconclusive. Predictions remain observational.
+
+- **COMPLETED** · 87 verified fits. Three invalid controls had empty battlefield tensors and were excluded before scoring. New-game results and validation metrics are separate.
+- **COMPLETED** · Verified reference and multiple candidates for 561 first attacks, conditional top-1 58.59%. Joint correct timing and target 8.01% of 1,257.
+- **FAILED** · On 310 same-type creep choices, the neural score 46.88% trailed the lowest-health rule 53.87%.
+- **UNVERIFIED** · Physical control, true collision areas, causal gameplay impact and broad transfer. The 36-frame blind image review was performed by an AI, with no independent human adjudication.
+- **PLANNED** · Collect consented examples of target switches, compare against the low-health rule and measure joint first attacks on fresh matches.
+
+[Metrics](metrics/v0.4.0.json) · [Experiment](docs/versions/v0.4.0.md) · [Timing](docs/benchmarks/README.md)
+
+The 0.4 CNN reads local stripes. A camera-aware tracker assigns visual IDs. An 80-unit GRU proposes intent and an attention head ranks up to 16 candidates. The ground grid and visual cooldown estimator are auxiliary. For handoff, separate identity coverage, conditional rank, full-denominator success, and restored-track vetoes. A local 30-minute player-perspective replay confirmed rendered cursor observations after post-hoc alignment. The deployment path only uses current and historical pixels. Inspect the [full study](progress/experiments/perception.md) for timing, remaining risks and the test design.
 
 ## Findings to preserve
 
