@@ -14,9 +14,9 @@
     "true_move_delta": 83
   },
   "schema_version": 1,
-  "source_revision": "d8e9eba3328f",
+  "source_revision": "77d166249be2",
   "target_accuracy": null,
   "tracking_accuracy": null,
-  "updated_at": "2026-12-24T09:06:31Z",
+  "updated_at": "2026-12-24T09:27:57Z",
   "version": "0.4.0"
 }

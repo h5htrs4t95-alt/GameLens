@@ -8,7 +8,7 @@
 
 **See. Understand. Act.** 从可见像素理解游戏、模仿人类行为，研究实时决策。首个研究场景是 Dota 2，客户端保持只读。
 
-> **0.4.0 · RUNNING**　验证定向攻击时机和候选排序　[最新有效数据](metrics/latest.json)
+> **0.4.0 · RUNNING**　在独立评分前封存模型和规则　[最新有效数据](metrics/latest.json)
 
 ## 从录像中学到了什么
 
@@ -19,7 +19,7 @@
 | [0.1 基础](docs/versions/v0.1.0.md) | 录像单步 107.7 毫秒 | 延迟不能代表决策正确率 |
 | [0.2 影子](docs/versions/v0.2.0.md) | 后台窗口采集 32.0 FPS | 未取得实战成功证据 |
 | [0.3 学习](docs/versions/v0.3.0.md) | 91,925 个监督窗口 | 没有输入战场单位 |
-| [0.4 感知](docs/versions/v0.4.0.md) | 验证定向攻击时机和候选排序 | 见[能力边界](docs/limitations/README.md) |
+| [0.4 感知](docs/versions/v0.4.0.md) | 在独立评分前封存模型和规则 | 见[能力边界](docs/limitations/README.md) |
 
 ![学习曲线](assets/charts/learning.svg)
 

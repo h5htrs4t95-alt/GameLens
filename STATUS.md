@@ -3,11 +3,11 @@
 | Field | Last recorded value |
 |---|---|
 | Version | 0.4.0 · Perception |
-| Stage | **RUNNING** · Test directed attack timing and candidate ranking |
-| Observed | 2026-12-24T09:06:31Z UTC |
-| Development revision | `d8e9eba3328f` |
-| Training | intent · COMPLETED · epoch 12/12 · last observed 2026-12-24T09:06:31+00:00 |
-| Next | Seal models and scoring rules before independent evaluation |
+| Stage | **RUNNING** · Seal models and scoring rules before independent evaluation |
+| Observed | 2026-12-24T09:27:57Z UTC |
+| Development revision | `77d166249be2` |
+| Training | encoder · COMPLETED · epoch 12/12 · last observed 2026-12-24T09:18:19+00:00 |
+| Next | Score frozen policies on unseen games |
 | Human assistance | No blocking request recorded. Human input studies require new consent. |
 
 This is a point-in-time snapshot. A stopped publisher leaves the previous timestamp in place. [Latest verified metrics](metrics/latest.json) are independent of work in progress.
@@ -23,8 +23,8 @@ This is a point-in-time snapshot. A stopped publisher leaves the previous timest
 - **COMPLETED**　Evaluate detection and role assignment on visible bars
 - **COMPLETED**　Measure camera compensation and track continuity
 - **COMPLETED**　Train matched controls with and without human cursor signals
-- **RUNNING**　Test directed attack timing and candidate ranking
-- **PLANNED**　Seal models and scoring rules before independent evaluation
+- **COMPLETED**　Test directed attack timing and candidate ranking
+- **RUNNING**　Seal models and scoring rules before independent evaluation
 - **PLANNED**　Score frozen policies on unseen games
 - **PLANNED**　Check read-only inference, review and data controls
 - **PLANNED**　Review evidence and document remaining gaps
@@ -37,6 +37,7 @@ This is a point-in-time snapshot. A stopped publisher leaves the previous timest
 - Small match counts limit inference across players and game patches.
 - A valid client capture alone cannot establish a stable player camera.
 - No synchronized participant keyboard or mouse demonstration is in this study.
+- New evaluation games remain sealed during model selection.
 
 Test correspondence before using automatic labels. Audit the signals available to a cursor-free policy and score failures separately. Use matched data, separate game splits and a fixed horizon.
 

@@ -1,6 +1,6 @@
 # Handoff for independent review
 
-**Snapshot**　2026-12-24T09:06:31Z UTC · d8e9eba3328f · Test directed attack timing and candidate ranking
+**Snapshot**　2026-12-24T09:27:57Z UTC · 77d166249be2 · Seal models and scoring rules before independent evaluation
 
 ## Goal and boundaries
 
