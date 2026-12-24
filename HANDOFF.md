@@ -1,6 +1,6 @@
 # Handoff for independent review
 
-**Snapshot**　2026-12-24T04:08:14Z UTC · 4e7dd06b0a1b · Evaluate detection and role assignment on visible bars
+**Snapshot**　2026-12-24T04:08:27Z UTC · 4e7dd06b0a1b · Evaluate detection and role assignment on visible bars
 
 ## Goal and boundaries
 
