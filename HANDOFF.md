@@ -1,6 +1,6 @@
 # Handoff for independent review
 
-**Snapshot**　2026-12-24T08:43:59Z UTC · 45986da6729f · Test directed attack timing and candidate ranking
+**Snapshot**　2026-12-24T08:59:55Z UTC · 629580e8c237 · Test directed attack timing and candidate ranking
 
 ## Goal and boundaries
 
