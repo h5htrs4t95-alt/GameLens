@@ -4,9 +4,9 @@
 |---|---|
 | Version | 0.4.0 · Perception |
 | Stage | **RUNNING** · Test directed attack timing and candidate ranking |
-| Observed | 2026-12-24T04:49:58Z UTC |
+| Observed | 2026-12-24T04:56:10Z UTC |
 | Development revision | `15e19bab4bbe` |
-| Training | intent · COMPLETED · epoch 12/12 · last observed 2026-12-24T04:46:38+00:00 |
+| Training | ranker · COMPLETED · epoch 26/26 · last observed 2026-12-24T04:50:21+00:00 |
 | Next | Seal models and scoring rules before independent evaluation |
 | Human assistance | No blocking request recorded. Human input studies require new consent. |
 
