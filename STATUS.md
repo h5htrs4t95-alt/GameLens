@@ -4,8 +4,8 @@
 |---|---|
 | Version | 0.4.0 · Perception |
 | Stage | **RUNNING** · Check read-only inference, review and data controls |
-| Observed | 2026-12-29T05:28:42Z UTC |
-| Development revision | `552bfd274333` |
+| Observed | 2026-12-29T05:59:06Z UTC |
+| Development revision | `fa6d9b465651` |
 | Training | encoder · COMPLETED · epoch 12/12 · last observed 2026-12-24T09:18:19+00:00 |
 | Next | Review evidence and document remaining gaps |
 | Human assistance | No blocking request recorded. Human input studies require new consent. |

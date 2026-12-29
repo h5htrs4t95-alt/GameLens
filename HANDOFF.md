@@ -1,6 +1,6 @@
 # Handoff for independent review
 
-**Snapshot**　2026-12-29T05:28:42Z UTC · 552bfd274333 · Check read-only inference, review and data controls
+**Snapshot**　2026-12-29T05:59:06Z UTC · fa6d9b465651 · Check read-only inference, review and data controls
 
 ## Goal and boundaries
 
