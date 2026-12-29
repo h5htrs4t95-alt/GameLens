@@ -7,6 +7,8 @@
 
 Current phase · Review evidence and document remaining gaps. [Snapshot](STATUS.md)
 
-**Verified evaluation** · 2026-12-29T13:59:01+08:00 · aad0b3addc4c · 51,394 windows. [Results](metrics/v0.4.0.json)
+**Verified evaluation** · 2026-12-29T16:47:29+08:00 · aad0b3addc4c · 51,394 windows. [Results](metrics/v0.4.0.json)
 
 2026-12-29 · Added a separate zero-shot transfer test and timed the expanded client pipeline. Supplement fa6d9b465651.
+
+2026-12-29 · Added the separate targeting-form probe (999c2568ab20).

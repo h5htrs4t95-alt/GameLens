@@ -68,3 +68,7 @@ Without retraining, the visual model scored 0.3493 macro F1 versus 0.2933 for pa
 Another local Drow Ranger replay test ran for 30 minutes and included preview serialization. It captured 31.99 FPS, ran full perception at 7.94 Hz and processed 25.41 visual updates/s including optical flow. Published decisions averaged 3.39 Hz. P95 through proposal was 31.85 ms, excluding browser paint. Invalid visuals, identity checks and warm-up reduced coverage. There was no action execution.
 
 On separate development video, 108,000 frames yielded 17,990 decisions. CPU FP32 was best for isolated single requests in the measured setup. GPU FP32 improved batch throughput. Low precision changed some predicted classes. See the supplement in the aggregate metric record.
+
+## Why a cast can miss its target
+
+The original entity path only accepted one ability. Lina's first skill alone accounted for 313 unit orders and 399 ground orders. This limits joint success even at a correctly predicted time. A separate 1,605-sample logistic probe was evaluated on 114 first-skill orders in four more Hoodwink matches. Its conditional macro F1 of 0.748 did not reliably beat a visible-enemy rule at 0.761. The paired change interval spans -0.092 to +0.032. The primary study remains unchanged.

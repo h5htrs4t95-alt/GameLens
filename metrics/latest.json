@@ -654,6 +654,33 @@
       "seed": 301,
       "validation_macro_f1": 0.421702
     },
+    "skill_form": {
+      "blocked_q_per_seed": [
+        27,
+        30,
+        17
+      ],
+      "conditional_f1": {
+        "form": 0.748122,
+        "ground": 0.412371,
+        "hero": 0.761052,
+        "target": 0.22973
+      },
+      "delta": -0.01293,
+      "matches": 4,
+      "paired_ci": [
+        -0.091929,
+        0.03211
+      ],
+      "primary_ground_q": 399,
+      "primary_unit_q": 313,
+      "primary_unit_r": 67,
+      "scope": "Separate post-hoc diagnosis and disjoint four-game test. Conditional skill-one order form. No click identity or autonomous effect.",
+      "source_revision": "999c2568ab20",
+      "test_samples": 114,
+      "training_samples": 1605,
+      "validation_samples": 347
+    },
     "source_revision": "fa6d9b465651",
     "transfer": {
       "arms": {
@@ -794,7 +821,7 @@
       },
       "test_windows": 49946
     },
-    "verified_at": "2026-12-29T13:59:01+08:00"
+    "verified_at": "2026-12-29T16:47:29+08:00"
   },
   "target_accuracy": 0.585859,
   "target_accuracy_scope": "Top-1 conditional on verified target in a multi-candidate set",
@@ -1124,7 +1151,7 @@
   "training_duration_s": 617.68,
   "training_samples": 91926,
   "uncertainty": "Mean of three seeds. Paired 95% percentile intervals over 5000 game resamples. Six games limit inference.",
-  "updated_at": "2026-12-29T13:59:01+08:00",
+  "updated_at": "2026-12-29T16:47:29+08:00",
   "validation_samples": 23482,
   "version": "0.4.0",
   "withdrawn": 3
