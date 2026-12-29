@@ -2,13 +2,13 @@
 
 [English](README.md)　/　[简体中文](README.zh-CN.md)　·　[Research Lab](https://h5htrs4t95-alt.github.io/GameLens/)　·　[Status](STATUS.md)　·　[Handoff](HANDOFF.md)
 
-![Stage](https://img.shields.io/badge/Perception-RUNNING-007d72?style=flat-square) ![Protocol](https://img.shields.io/badge/Evaluation-match%20held%20out-335485?style=flat-square) ![Mode](https://img.shields.io/badge/Client-read%20only-53576f?style=flat-square)
+![Stage](https://img.shields.io/badge/Perception-COMPLETED-007d72?style=flat-square) ![Protocol](https://img.shields.io/badge/Evaluation-match%20held%20out-335485?style=flat-square) ![Mode](https://img.shields.io/badge/Client-read%20only-53576f?style=flat-square)
 
 # GameLens
 
 **See. Understand. Act.** 从可见像素理解游戏、模仿人类行为，研究实时决策。首个研究场景是 Dota 2，客户端保持只读。
 
-> **0.4.0 · RUNNING**　审查交付证据与未解问题　[最新有效数据](metrics/latest.json)
+> **0.4.0 · COMPLETED**　感知研究已完成，真实游戏自主操作尚未验证　[最新有效数据](metrics/latest.json)
 
 ## 不读取鼠标坐标，还能选对单位吗？
 
@@ -36,7 +36,7 @@
 | [0.1 基础](docs/versions/v0.1.0.md) | 录像单步 107.7 毫秒 | 延迟不能代表决策正确率 |
 | [0.2 影子](docs/versions/v0.2.0.md) | 后台窗口采集 32.0 FPS | 未取得实战成功证据 |
 | [0.3 学习](docs/versions/v0.3.0.md) | 91,925 个监督窗口 | 没有输入战场单位 |
-| [0.4 感知](docs/versions/v0.4.0.md) | 审查交付证据与未解问题 | 见[能力边界](docs/limitations/README.md) |
+| [0.4 感知](docs/versions/v0.4.0.md) | 感知研究已完成，真实游戏自主操作尚未验证 | 见[能力边界](docs/limitations/README.md) |
 
 ![学习曲线](assets/charts/learning.svg)
 

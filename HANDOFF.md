@@ -1,6 +1,6 @@
 # Handoff for independent review
 
-**Snapshot**　2026-12-29T09:56:17Z UTC · d20dd6079ae4 · Review evidence and document remaining gaps
+**Snapshot**　2026-12-29T10:16:24Z UTC · 82c51d06f8de · COMPLETED · Perception study complete · Live control remains unverified
 
 ## Goal and boundaries
 

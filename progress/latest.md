@@ -1,6 +1,6 @@
 # Latest snapshot
 
-2026-12-29T09:56:17Z UTC · RUNNING · Review evidence and document remaining gaps
+2026-12-29T10:16:24Z UTC · COMPLETED · Perception study complete · Live control remains unverified
 
 [Status](../STATUS.md) · [Handoff](../HANDOFF.md)
 

@@ -11,7 +11,9 @@ p{color:#b4c4d5;max-width:760px}small{color:#83edcf;font:14px monospace;letter-s
 article{background:#102335;border:1px solid #294450;border-radius:20px;padding:22px}article strong{font-size:36px;color:#83edcf;display:block}
 section{padding:50px 0;border-top:1px solid #294450;margin-top:36px}svg,img{display:block;width:100%;height:auto}.plots{display:grid;grid-template-columns:1fr;gap:20px}.path{color:#83edcf;font:17px/2 monospace}
 footer{color:#92a8bf;font-size:14px}@media(max-width:760px){.hero,.tiles{grid-template-columns:1fr}.hero svg{display:none}nav{gap:12px}.hero{padding-top:40px}section{padding:28px 0}}
-</style></head><body><main><nav><b>◎ GameLens</b><a href="#results">Evidence</a><a href="#design">Architecture</a><a href="#history">Milestones</a><a href="https://github.com/h5htrs4t95-alt/GameLens/blob/main/README.zh-CN.md">中文</a></nav>
+small{overflow-wrap:anywhere}.tiles article{min-width:0}.tiles strong{font-variant-numeric:tabular-nums}.row a{padding:6px 0}a:focus-visible{outline:2px solid #83edcf;outline-offset:4px}.plots a{display:block}.plots img{border-radius:18px}.hint{font-size:14px;color:#b4c4d5}
+@media(max-width:760px){nav b{flex-basis:100%}nav{gap:8px 13px}.row{gap:8px 16px}.tiles{gap:10px}.tiles article{padding:15px 19px}article strong{font-size:29px}}
+</style></head><body><main><nav><b>◎ GameLens</b><a href="#perception">Evidence</a><a href="#client">Client</a><a href="#design">Architecture</a><a href="#history">Milestones</a><a lang="zh-CN" href="https://github.com/h5htrs4t95-alt/GameLens/blob/main/README.zh-CN.md">中文</a></nav>
 <div class="hero"><div><small>GAME AI RESEARCH LAB　 /　 VISION</small><h1>See.<br>Understand.<br><span style="color:#83edcf">Act.</span></h1>
 <p>A real-time visual game agent research project exploring gameplay understanding, imitation learning and autonomous decision-making.</p><a href="https://github.com/h5htrs4t95-alt/GameLens">Explore the research repository ↗</a></div>
 <svg viewBox="0 0 400 440" aria-label="Abstract sensing motif"><defs><pattern id="mesh" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.5" fill="#335065"/></pattern></defs><rect width="400" height="440" fill="url(#mesh)"/>
@@ -19,12 +21,24 @@ footer{color:#92a8bf;font-size:14px}@media(max-width:760px){.hero,.tiles{grid-te
 <path d="M21 331Q119 373 204 211T377 43" stroke="#8df2ca" stroke-width="4" stroke-dasharray="7 7"/>
 <path d="M154 188v-27h27m46 0h27v27m0 46v27h-27m-46 0h-27v-27" stroke="#8df2ca" stroke-width="6"/>
 <circle cx="204" cy="211" r="15" fill="#8df2ca"/><circle cx="97" cy="178" r="10" fill="#edb376"/><circle cx="310" cy="283" r="10" fill="#a196f4"/></g></svg></div>
-<article><small>0.4 PERCEPTION　 /　 RUNNING　 ·　 2026-12-29T09:56:17Z</small><h3>Review evidence and document remaining gaps</h3><p>审查交付证据与未解问题</p><a href="https://github.com/h5htrs4t95-alt/GameLens/blob/main/STATUS.md">Last verified update ↗</a></article>
-<section id="perception"><small>FEATURED STUDY　 /　 0.4</small><h2>Seeing the field helps. Controlling the timing is harder.</h2>
-<div class="tiles"><article><strong>51,394</strong>Scored windows · 6 games</article><article><strong>58.6%</strong>Top choice · 561 eligible cases</article><article><strong>8.0%</strong>Right time and unit · all 1,257</article></div>
-<p>Adding visual objects raised macro F1 by 0.0666 over a HUD-only model. Deciding when to attack and keeping a credible set of targets remain the largest gaps. A simple health rule still wins on similar creeps.</p>
-<div class="plots"><img src="figures/selection.svg" alt="Selection coverage and all-order joint result"><img src="figures/perception.svg" alt="Paired models across the same new games"></div></section>
-<section id="transfer"><small>GENERALIZATION　 /　 HOODWINK</small><h2>What transfers to another hero?</h2><p>The frozen policy saw 49,946 windows in six further matches. Macro F1 improved with visual objects, but first-attack recall fell. The figure compares each metric within the same cohort.</p><img src="figures/transfer.svg" alt="Macro F1 and first attack recall on six new games"></section><section id="results"><small>01　 /　 LEARNING FROM GAMEPLAY · 0.3</small><h2>What can two seconds of visual history tell us?</h2>
+<article><small>0.4 PERCEPTION　 /　 COMPLETED　 ·　 2026-12-29T10:16:24Z</small><h3>Perception study complete · Live control remains unverified</h3><p lang="zh-CN">感知研究已完成，真实游戏自主操作尚未验证</p><div class="row"><a href="https://github.com/h5htrs4t95-alt/GameLens/blob/main/STATUS.md">Research status ↗</a><a href="https://github.com/h5htrs4t95-alt/GameLens/blob/main/HANDOFF.md">Handoff ↗</a><a href="https://github.com/h5htrs4t95-alt/GameLens/blob/main/metrics/latest.json">Metrics ↗</a></div></article>
+<section id="perception"><small>OFFLINE STUDY　 /　 0.4</small><h2>Seeing the field helps. Choosing when to attack is harder.</h2>
+<div class="tiles"><article><strong>51,394</strong>Scored windows · 6 games</article><article><strong>58.59%</strong>Top choice · 561 eligible cases</article><article><strong>8.01%</strong>Right time and unit · all 1,257 first attacks</article></div>
+<p>Adding visible units to the hero panel raised macro F1 by 0.0666 without a cursor coordinate channel. Rendered pointers and interaction cues could still affect the image.</p>
+<p>The target entered the candidate list for 591 of 1,257 attacks. Only 561 had that target and at least one alternative. For 310 choices among similar creeps, the lowest-health rule beat the network, 53.87% to 46.88%.</p>
+<p class="hint">Open a chart for the full-size figure.</p>
+<div class="plots"><a href="figures/selection.svg"><img src="figures/selection.svg" alt="Selection coverage and all-order joint result"></a><a href="figures/perception.svg"><img src="figures/perception.svg" alt="Paired models across the same new games"></a></div></section>
+<section id="client"><small>CLIENT BENCHMARK　 /　 READ ONLY</small><h2>How often can the agent make a proposal?</h2>
+<p>A 30-minute observation of an official local Dota 2 replay ran alongside the agent. The agent sent no input. We measured speed here and prediction accuracy on separate held-out matches.</p>
+<div class="tiles"><article><strong>31.99 FPS</strong>Window capture</article><article><strong>3.39 Hz</strong>Published decisions including waits</article><article><strong>31.85 ms</strong>Capture to proposal · P95</article></div>
+<p>Full perception ran at 7.94 Hz. Camera and hero checks, scene changes and warm-up limited publication to 6,101 decisions, below the 5 Hz goal. Latency excludes browser paint.</p>
+<a href="https://github.com/h5htrs4t95-alt/GameLens/blob/main/docs/benchmarks/README.md">Inspect benchmark conditions ↗</a></section>
+<section id="transfer"><small>GENERALIZATION　 /　 HOODWINK</small><h2>What transfers to another hero?</h2>
+<p>Across 49,946 windows in six further matches, adding visible units raised macro F1 from 0.2933 to 0.3493. First-attack recall fell from 17.7% to 15.9%. The frozen model got timing and target right for 7.11% of 774 first attacks.</p>
+<a href="figures/transfer.svg"><img src="figures/transfer.svg" alt="Macro F1 and first attack recall on six new games"></a>
+<h3>Can the model tell a unit cast from a ground cast?</h3>
+<p>A separate test in four more games compared 114 first-skill orders. A learned classifier scored 0.748 macro F1 against 0.761 for a visibility rule. This test assumes the player already chose the skill. It leaves timing and target accuracy open.</p>
+</section><section id="results"><small>01　 /　 LEARNING FROM GAMEPLAY · 0.3</small><h2>What can two seconds of visual history tell us?</h2>
 <div class="tiles"><article><strong>91,925</strong>Training windows</article><article><strong>44,959</strong>Held-out windows</article><article><strong>0.397</strong>Temporal macro F1</article></div>
 <p>Version 0.3 used the panel and cursor visible in the video. Extra cursor samples improved the composite score but reduced attack recall. We report true action timing and incorrect calls separately.</p>
 <div class="plots"><img src="figures/comparison.svg" alt="Macro F1 on the same four games"><img src="figures/scale.svg" alt="Learning curve across seven budgets"></div></section>

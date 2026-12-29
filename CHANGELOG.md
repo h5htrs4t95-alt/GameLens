@@ -1,11 +1,11 @@
 # Version history
 
-- [0.4.0 · Perception](docs/versions/v0.4.0.md) — RUNNING
+- [0.4.0 · Perception](docs/versions/v0.4.0.md) — COMPLETED
 - [0.3.0 · Learning](docs/versions/v0.3.0.md) — COMPLETED
 - [0.2.0 · Shadow](docs/versions/v0.2.0.md) — COMPLETED
 - [0.1.0 · Foundation](docs/versions/v0.1.0.md) — COMPLETED
 
-Current phase · Review evidence and document remaining gaps. [Snapshot](STATUS.md)
+Current phase · Perception study complete · Live control remains unverified. [Snapshot](STATUS.md)
 
 **Verified evaluation** · 2026-12-29T16:47:29+08:00 · aad0b3addc4c · 51,394 windows. [Results](metrics/v0.4.0.json)
 

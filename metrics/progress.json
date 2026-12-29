@@ -26,10 +26,10 @@
     "review"
   ],
   "phase": "release",
-  "revision": "d20dd6079ae4",
+  "revision": "82c51d06f8de",
   "schema_version": 1,
-  "status": "RUNNING",
-  "updated_at": "2026-12-29T09:56:17Z",
+  "status": "COMPLETED",
+  "updated_at": "2026-12-29T10:16:24Z",
   "verified": [
     "audit",
     "geometry",
@@ -39,6 +39,7 @@
     "ranking",
     "freeze",
     "evaluation",
-    "studio"
+    "studio",
+    "release"
   ]
 }

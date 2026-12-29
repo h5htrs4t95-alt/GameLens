@@ -3,11 +3,11 @@
 | Field | Last recorded value |
 |---|---|
 | Version | 0.4.0 · Perception |
-| Stage | **RUNNING** · Review evidence and document remaining gaps |
-| Observed | 2026-12-29T09:56:17Z UTC |
-| Development revision | `d20dd6079ae4` |
+| Stage | **COMPLETED** · Perception study complete · Live control remains unverified |
+| Observed | 2026-12-29T10:16:24Z UTC |
+| Development revision | `82c51d06f8de` |
 | Training | encoder · COMPLETED · epoch 12/12 · last observed 2026-12-24T09:18:19+00:00 |
-| Next | Review evidence and document remaining gaps |
+| Next | 0.5 · New matches, first-order timing and consented demonstrations |
 | Human assistance | No blocking request recorded. Human input studies require new consent. |
 
 This is a point-in-time snapshot. A stopped publisher leaves the previous timestamp in place. [Latest verified metrics](metrics/latest.json) are independent of work in progress.
@@ -39,7 +39,7 @@ The policy saw the HUD and measured units. On 51,394 windows, C reached **0.3901
 - **COMPLETED**　Seal models and scoring rules before independent evaluation
 - **COMPLETED**　Score frozen policies on unseen games
 - **COMPLETED**　Check read-only inference, review and data controls
-- **RUNNING**　Review evidence and document remaining gaps
+- **COMPLETED**　Review evidence and document remaining gaps
 
 ## Limits and current checks
 

@@ -2,7 +2,7 @@
 
 [English](README.md)　/　[简体中文](README.zh-CN.md)　·　[Research Lab](https://h5htrs4t95-alt.github.io/GameLens/)　·　[Status](STATUS.md)　·　[Handoff](HANDOFF.md)
 
-![Stage](https://img.shields.io/badge/Perception-RUNNING-007d72?style=flat-square) ![Protocol](https://img.shields.io/badge/Evaluation-match%20held%20out-335485?style=flat-square) ![Mode](https://img.shields.io/badge/Client-read%20only-53576f?style=flat-square)
+![Stage](https://img.shields.io/badge/Perception-COMPLETED-007d72?style=flat-square) ![Protocol](https://img.shields.io/badge/Evaluation-match%20held%20out-335485?style=flat-square) ![Mode](https://img.shields.io/badge/Client-read%20only-53576f?style=flat-square)
 
 # GameLens
 
@@ -10,7 +10,7 @@ A real-time visual game agent research project exploring gameplay understanding,
 
 **See. Understand. Act.** We study how a visual agent can select a target before a player acts. Dota 2 is the first domain. The live client is observation-only.
 
-> **0.4.0 · RUNNING**　Review evidence and document remaining gaps　[Latest verified evidence](metrics/latest.json)
+> **0.4.0 · COMPLETED**　Perception study complete · Live control remains unverified　[Latest verified evidence](metrics/latest.json)
 
 ## Can a model choose a unit without cursor coordinates?
 
@@ -36,7 +36,7 @@ On four earlier held-out matches, a short history of panel and visible cursor si
 | [Foundation](docs/versions/v0.1.0.md) | 107.7 ms per replay turn | Latency measures scheduling |
 | [Shadow](docs/versions/v0.2.0.md) | 32.0 FPS window capture | Background stream, no confirmed combat |
 | [Learning](docs/versions/v0.3.0.md) | 91,925 supervised windows | No raw battlefield input |
-| [Perception](docs/versions/v0.4.0.md) | Review evidence and document remaining gaps | See [acceptance boundaries](docs/limitations/README.md) |
+| [Perception](docs/versions/v0.4.0.md) | Perception study complete · Live control remains unverified | See [acceptance boundaries](docs/limitations/README.md) |
 
 ![Learning curve](assets/charts/learning.svg)
 
