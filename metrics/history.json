@@ -951,6 +951,226 @@
           "truth": 196
         }
       },
+      "supplement": {
+        "compute_validation": {
+          "cpu_fp32": {
+            "changed_classes": 0,
+            "n": 23482,
+            "pipeline_p95_ms": 10.4111,
+            "single_p95_ms": 0.5124
+          },
+          "cuda_bfloat16": {
+            "changed_classes": 76,
+            "n": 23482,
+            "pipeline_p95_ms": 14.5005,
+            "single_p95_ms": 1.2886
+          },
+          "cuda_float16": {
+            "changed_classes": 7,
+            "n": 23482,
+            "pipeline_p95_ms": 14.2268,
+            "single_p95_ms": 1.3323
+          },
+          "cuda_fp32": {
+            "changed_classes": 0,
+            "n": 23482,
+            "pipeline_p95_ms": 11.7946,
+            "single_p95_ms": 0.9842
+          }
+        },
+        "development_playback": {
+          "counts": {
+            "decoded": 108000,
+            "expired": 1,
+            "published": 17990
+          },
+          "decision_hz": 4.997256,
+          "duration": 3599.97596,
+          "fps": 30.0002,
+          "perception_hz": 10.000067,
+          "screen_hz": 30.0002,
+          "timing_ms": {
+            "mean": 10.9227,
+            "p50": 10.5977,
+            "p95": 14.1594,
+            "p99": 18.9247
+          }
+        },
+        "expanded_client": {
+          "capture_fps": 31.9918,
+          "counts": {
+            "acquired": 57586,
+            "expired": 1,
+            "invalid_scene": 1590,
+            "published": 6101,
+            "sampled": 17997,
+            "source_drops": 7,
+            "unconfirmed_hero": 2109,
+            "warming": 1046
+          },
+          "decision_hz": 3.3894,
+          "duration_s": 1800.0238,
+          "perception_hz": 7.9432,
+          "preview_serialize_ms": {
+            "mean": 4.6972,
+            "p95": 7.1695
+          },
+          "timing_ms": {
+            "mean": 23.6983,
+            "p50": 22.5676,
+            "p95": 31.8492,
+            "p99": 34.4195
+          },
+          "visual_tick_hz": 25.4107
+        },
+        "repeatability": {
+          "identical_weights": true,
+          "resumed": true,
+          "seed": 301,
+          "validation_macro_f1": 0.421702
+        },
+        "source_revision": "fa6d9b465651",
+        "transfer": {
+          "arms": {
+            "A": {
+              "active_accuracy": 0.412126,
+              "attack_recall": 0.223852,
+              "cast_recall": 0.098545,
+              "first": 0.176572,
+              "macro_f1": 0.293283
+            },
+            "B": {
+              "active_accuracy": 0.393405,
+              "attack_recall": 0.269983,
+              "cast_recall": 0.232143,
+              "first": 0.240741,
+              "macro_f1": 0.343801
+            },
+            "C": {
+              "active_accuracy": 0.537049,
+              "attack_recall": 0.213223,
+              "cast_recall": 0.277116,
+              "first": 0.159345,
+              "macro_f1": 0.349337
+            },
+            "D": {
+              "active_accuracy": 0.540202,
+              "attack_recall": 0.25085,
+              "cast_recall": 0.388228,
+              "first": 0.228251,
+              "macro_f1": 0.377607
+            },
+            "E": {
+              "active_accuracy": 0.523194,
+              "attack_recall": 0.222364,
+              "cast_recall": 0.273148,
+              "first": 0.169681,
+              "macro_f1": 0.349812
+            },
+            "onset": {
+              "active_accuracy": 0.437453,
+              "attack_recall": 0.270408,
+              "cast_recall": 0.26455,
+              "first": 0.215762,
+              "macro_f1": 0.346023
+            }
+          },
+          "comparisons": {
+            "hybrid": {
+              "ci": [
+                0.645051,
+                0.74477
+              ],
+              "mean": 0.693333,
+              "sd": 0.016166
+            },
+            "hybrid-network": {
+              "ci": [
+                -0.027526,
+                0.02798
+              ],
+              "mean": 0.001333,
+              "sd": 0.004619
+            },
+            "hybrid_joint": {
+              "ci": [
+                0.050491,
+                0.089207
+              ],
+              "mean": 0.066753,
+              "sd": 0.00757
+            },
+            "hybrid_joint-network_joint": {
+              "ci": [
+                -0.0102,
+                0.000956
+              ],
+              "mean": -0.004307,
+              "sd": 0.00269
+            },
+            "low": {
+              "ci": [
+                0.454545,
+                0.515392
+              ],
+              "mean": 0.484,
+              "sd": 0.0
+            },
+            "low_joint": {
+              "ci": [
+                0.033719,
+                0.08252
+              ],
+              "mean": 0.053833,
+              "sd": 0.006503
+            },
+            "network": {
+              "ci": [
+                0.65376,
+                0.735568
+              ],
+              "mean": 0.692,
+              "sd": 0.012
+            },
+            "network-low": {
+              "ci": [
+                0.163898,
+                0.25037
+              ],
+              "mean": 0.208,
+              "sd": 0.012
+            },
+            "network_joint": {
+              "ci": [
+                0.054564,
+                0.097694
+              ],
+              "mean": 0.071059,
+              "sd": 0.010255
+            }
+          },
+          "conditions": "Separate cohort. Lina weights on six previously unscored Hoodwink matches, three per team. No adaptation. Skills excluded.",
+          "macro_f1_change": {
+            "ci": [
+              0.042294,
+              0.071392
+            ],
+            "mean": 0.056054,
+            "sd": 0.011374
+          },
+          "matches": 6,
+          "seconds_per_game": 1800,
+          "targeting": {
+            "changed_rule": 87,
+            "found": 290,
+            "known": 481,
+            "multi": 250,
+            "total": 774
+          },
+          "test_windows": 49946
+        },
+        "verified_at": "2026-12-29T13:59:01+08:00"
+      },
       "target_accuracy": 0.585859,
       "target_accuracy_scope": "Top-1 conditional on verified target in a multi-candidate set",
       "targeting": {
@@ -1279,7 +1499,7 @@
       "training_duration_s": 617.68,
       "training_samples": 91926,
       "uncertainty": "Mean of three seeds. Paired 95% percentile intervals over 5000 game resamples. Six games limit inference.",
-      "updated_at": "2026-12-24T10:17:39Z",
+      "updated_at": "2026-12-29T13:59:01+08:00",
       "validation_samples": 23482,
       "version": "0.4.0",
       "withdrawn": 3

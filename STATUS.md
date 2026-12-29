@@ -3,9 +3,9 @@
 | Field | Last recorded value |
 |---|---|
 | Version | 0.4.0 · Perception |
-| Stage | **RUNNING** · Check read-only inference, review and data controls |
-| Observed | 2026-12-29T05:59:06Z UTC |
-| Development revision | `fa6d9b465651` |
+| Stage | **RUNNING** · Review evidence and document remaining gaps |
+| Observed | 2026-12-29T06:18:11Z UTC |
+| Development revision | `16ef243ea46b` |
 | Training | encoder · COMPLETED · epoch 12/12 · last observed 2026-12-24T09:18:19+00:00 |
 | Next | Review evidence and document remaining gaps |
 | Human assistance | No blocking request recorded. Human input studies require new consent. |
@@ -38,8 +38,8 @@ The policy saw the HUD and measured units. On 51,394 windows, C reached **0.3901
 - **COMPLETED**　Test directed attack timing and candidate ranking
 - **COMPLETED**　Seal models and scoring rules before independent evaluation
 - **COMPLETED**　Score frozen policies on unseen games
-- **RUNNING**　Check read-only inference, review and data controls
-- **PLANNED**　Review evidence and document remaining gaps
+- **COMPLETED**　Check read-only inference, review and data controls
+- **RUNNING**　Review evidence and document remaining gaps
 
 ## Limits and current checks
 
@@ -56,3 +56,10 @@ Test correspondence before using automatic labels. Audit the signals available t
 Status vocabulary · PLANNED / RUNNING / COMPLETED / FAILED / BLOCKED / UNVERIFIED.
 
 [Handoff](HANDOFF.md) · [Experiment history](metrics/history.json) · [Changes](CHANGELOG.md)
+
+
+## Out-of-hero check · Hoodwink
+
+Without retraining, the visual model scored 0.3493 macro F1 versus 0.2933 for panel-only on 49,946 windows from another six matches. First-attack recall declined from 17.7% to 15.9%. The joint timing-and-target rate was 7.11% across 774 first orders. This is a separate, later experiment.
+
+The expanded client run delivered 3.39 decisions/s including warm-up and gated scenes. Improving coverage remains open.

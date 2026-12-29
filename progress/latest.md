@@ -1,6 +1,6 @@
 # Latest snapshot
 
-2026-12-29T05:59:06Z UTC · RUNNING · Check read-only inference, review and data controls
+2026-12-29T06:18:11Z UTC · RUNNING · Review evidence and document remaining gaps
 
 [Status](../STATUS.md) · [Handoff](../HANDOFF.md)
 
@@ -15,3 +15,9 @@ The policy saw the HUD and measured units. On 51,394 windows, C reached **0.3901
 - **PLANNED** · Collect consented examples of target switches, compare against the low-health rule and measure joint first attacks on fresh matches.
 
 [Metrics](../metrics/v0.4.0.json) · [Experiment](../docs/versions/v0.4.0.md) · [Timing](../docs/benchmarks/README.md)
+
+## Out-of-hero check · Hoodwink
+
+Without retraining, the visual model scored 0.3493 macro F1 versus 0.2933 for panel-only on 49,946 windows from another six matches. First-attack recall declined from 17.7% to 15.9%. The joint timing-and-target rate was 7.11% across 774 first orders. This is a separate, later experiment.
+
+The expanded client run delivered 3.39 decisions/s including warm-up and gated scenes. Improving coverage remains open.

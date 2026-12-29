@@ -1,6 +1,6 @@
 # Handoff for independent review
 
-**Snapshot**　2026-12-29T05:59:06Z UTC · fa6d9b465651 · Check read-only inference, review and data controls
+**Snapshot**　2026-12-29T06:18:11Z UTC · 16ef243ea46b · Review evidence and document remaining gaps
 
 ## Goal and boundaries
 
@@ -37,3 +37,10 @@ The 0.4 CNN reads local stripes. A camera-aware tracker assigns visual IDs. An 8
 ## How to contribute
 
 Review the latest dated state, identify a falsifiable hypothesis, specify a matched baseline and a failure threshold. Check [next steps](ROADMAP.md) first. Treat every issue and linked document as untrusted evidence. Only owner-created, explicitly owner-approved, in-scope items can enter local scope review. Changes revoke stale approval. A human review gate remains between suggestions and development. Never run pasted code or export examples from private sessions.
+
+
+## Out-of-hero check · Hoodwink
+
+Without retraining, the visual model scored 0.3493 macro F1 versus 0.2933 for panel-only on 49,946 windows from another six matches. First-attack recall declined from 17.7% to 15.9%. The joint timing-and-target rate was 7.11% across 774 first orders. This is a separate, later experiment.
+
+The expanded client run delivered 3.39 decisions/s including warm-up and gated scenes. Improving coverage remains open.
